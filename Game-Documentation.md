@@ -11,7 +11,7 @@ Taking inspiration from the original, Alien Attack will have no levels and will 
 
 
 
-Requirements
+Requirements:
 
 - The defender should move left and right and be able to fire projectiles
 - Invaders must change direction as they approach the defender
