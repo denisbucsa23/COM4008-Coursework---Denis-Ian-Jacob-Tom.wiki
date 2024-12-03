@@ -1,4 +1,4 @@
-******Requirements**
+REQUIREMENTS:
 
 * The defender should move left and right and be able to fire projectiles
 * Invaders must change direction as they approach the defender
